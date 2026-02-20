@@ -1,0 +1,12 @@
+name: New Template Creation Test
+description: A test to see if this new command works
+branch: main
+variables:
+    - name: project_name
+      description: Banana bread
+      default: damn
+      required: false
+    - name: database_name
+      description: database name
+      default: admin
+      required: true
